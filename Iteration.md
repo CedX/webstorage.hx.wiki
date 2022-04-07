@@ -21,7 +21,7 @@ function main() {
 
 > The order of keys is user-agent defined, so you should not rely on it.
 
-If you have configured the instance to use a [key prefix](Key prefix), the iteration will only loop over the values that have that same key prefix:
+If you have configured the instance to use a [key prefix](Key-prefix), the iteration will only loop over the values that have that same key prefix:
 
 ```haxe
 import webstorage.Storage;

@@ -18,4 +18,4 @@ For detailed instructions, see the [installation guide](Installation).
 ## See also
 - [API reference](https://cedx.github.io/webstorage.hx)
 - [Haxelib package](https://lib.haxe.org/p/webstorage)
-- [Code coverage](https://coveralls.io/github/cedx/webstorage.hx)
+- [Code coverage](https://app.codecov.io/gh/cedx/webstorage.hx)

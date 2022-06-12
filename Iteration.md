@@ -1,4 +1,4 @@
-The `Storage` class is iterable: it implements the [`KeyValueIterable<String, String>`](https://api.haxe.org/KeyValueIterable.html) protocol.
+The [`Storage`](Programming-interface) class is iterable: it implements the [`KeyValueIterable<String, String>`](https://api.haxe.org/KeyValueIterable.html) protocol.
 You can go through all key/value pairs contained using a `for` loop:
 
 ```haxe

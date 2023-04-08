@@ -16,6 +16,6 @@ For detailed instructions, see the [installation guide](Installation).
 - [Events](Events)
 
 ## See also
-- [API reference](https://cedx.github.io/webstorage.hx)
+- [API reference](https://docs.belin.io/webstorage.hx)
 - [Haxelib package](https://lib.haxe.org/p/webstorage)
 - [Code coverage](https://app.codecov.io/gh/cedx/webstorage.hx)

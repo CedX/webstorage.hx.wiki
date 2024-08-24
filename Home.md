@@ -1,4 +1,4 @@
-Services for interacting with the [Web Storage](https://developer.mozilla.org/en-US/docs/Web/API/Storage), in [Haxe](https://haxe.org).
+Services for interacting with the [Web Storage](https://developer.mozilla.org/docs/Web/API/Storage), in [Haxe](https://haxe.org).
 
 ## Quick start
 Install the latest version of **Web Storage for Haxe** with [lix](https://github.com/lix-pm/lix.client) package manager:
@@ -14,8 +14,3 @@ For detailed instructions, see the [installation guide](Installation).
 - [Key prefix](Key-prefix)
 - [Iteration](Iteration)
 - [Events](Events)
-
-## See also
-- [API reference](https://docs.belin.io/webstorage.hx)
-- [Haxelib package](https://lib.haxe.org/p/webstorage)
-- [Code coverage](https://app.codecov.io/gh/cedx/webstorage.hx)
